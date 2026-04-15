@@ -1,0 +1,28 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <!-- 通话状态对应颜色 -->
+    <color name="state_idle">#FF9E9E9E</color>        <!-- 灰色 - 空闲 -->
+    <color name="state_incoming">#FF2196F3</color>     <!-- 蓝色 - 来电中 -->
+    <color name="state_outgoing">#FFFFC107</color>     <!-- 黄色 - 拨号中 -->
+    <color name="state_active">#FF4CAF50</color>       <!-- 绿色 - 通话中 -->
+    <color name="state_held">#FFFF9800</color>         <!-- 橙色 - 保持中 -->
+
+    <!-- 连接状态颜色 -->
+    <color name="connected">#FF4CAF50</color>          <!-- 绿色 - 已连接 -->
+    <color name="disconnected">#FFF44336</color>       <!-- 红色 - 未连接 -->
+
+    <!-- 区域背景 -->
+    <color name="status_area_bg">#FFF5F5F5</color>     <!-- 浅灰 - 状态展示区背景 -->
+    <color name="control_area_bg">#FFFAFAFA</color>    <!-- 更浅灰 - 控制区背景 -->
+
+    <!-- 按钮颜色 -->
+    <color name="btn_accept">#FF4CAF50</color>         <!-- 绿色 - 接听 -->
+    <color name="btn_reject">#FFF44336</color>         <!-- 红色 - 拒接 -->
+    <color name="btn_hangup">#FFF44336</color>         <!-- 红色 - 挂断 -->
+    <color name="btn_hold">#FFFF9800</color>           <!-- 橙色 - 保持 -->
+    <color name="btn_resume">#FF2196F3</color>         <!-- 蓝色 - 恢复 -->
+    <color name="btn_dial">#FF4CAF50</color>           <!-- 绿色 - 拨号 -->
+    <color name="btn_connect">#FF4CAF50</color>        <!-- 绿色 - 连接 -->
+    <color name="btn_disconnect">#FFF44336</color>     <!-- 红色 - 断开 -->
+    <color name="btn_simulate">#FF9C27B0</color>       <!-- 紫色 - 模拟操作 -->
+</resources>

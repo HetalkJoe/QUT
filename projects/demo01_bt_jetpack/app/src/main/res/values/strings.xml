@@ -1,0 +1,44 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name">蓝牙电话Demo</string>
+
+    <!-- 连接状态 -->
+    <string name="connection_disconnected">蓝牙未连接</string>
+    <string name="connection_connected">蓝牙已连接</string>
+    <string name="device_name_label">设备：%s</string>
+    <string name="device_name_none">无设备</string>
+
+    <!-- 通话状态 -->
+    <string name="call_state_idle">空闲</string>
+    <string name="call_state_incoming">来电中</string>
+    <string name="call_state_outgoing">拨号中</string>
+    <string name="call_state_active">通话中</string>
+    <string name="call_state_held">保持中</string>
+
+    <!-- 号码显示 -->
+    <string name="phone_number_label">号码：%s</string>
+    <string name="phone_number_none">无</string>
+
+    <!-- 操作按钮 -->
+    <string name="btn_accept">接听</string>
+    <string name="btn_reject">拒接</string>
+    <string name="btn_hangup">挂断</string>
+    <string name="btn_hold">保持</string>
+    <string name="btn_resume">恢复</string>
+    <string name="btn_dial">拨号</string>
+
+    <!-- 模拟控制区 -->
+    <string name="section_status">状态展示</string>
+    <string name="section_control">模拟控制</string>
+    <string name="btn_simulate_connect">模拟连接</string>
+    <string name="btn_simulate_disconnect">模拟断开</string>
+    <string name="btn_simulate_incoming">模拟来电</string>
+    <string name="btn_simulate_remote_answer">对方接听</string>
+    <string name="hint_incoming_number">输入来电号码</string>
+    <string name="hint_dial_number">输入拨号号码</string>
+
+    <!-- 错误提示 -->
+    <string name="error_not_connected">蓝牙未连接，无法操作</string>
+    <string name="error_empty_number">号码不能为空</string>
+    <string name="error_invalid_state">当前状态不允许此操作</string>
+</resources>

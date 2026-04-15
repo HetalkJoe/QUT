@@ -1,0 +1,59 @@
+# ===== Android Studio / IntelliJ IDEA =====
+*.iml
+.idea/
+*.ipr
+*.iws
+
+# ===== Gradle =====
+.gradle/
+build/
+!gradle-wrapper.jar
+gradle-app.setting
+
+# ===== Android 构建产物 =====
+/app/build/
+/app/.cxx/
+*.apk
+*.ap_
+*.dex
+*.class
+/captures/
+.externalNativeBuild/
+.cxx/
+output.json
+
+# ===== 本地配置（含 SDK 路径等敏感信息）=====
+local.properties
+
+# ===== 签名文件 =====
+*.jks
+*.keystore
+signing.properties
+
+# ===== 日志与临时文件 =====
+*.log
+*.tmp
+*.temp
+*.swp
+*~
+
+# ===== 操作系统 =====
+.DS_Store
+Thumbs.db
+ehthumbs.db
+Desktop.ini
+
+# ===== 自定义 Gradle Home（构建验证时生成）=====
+.gradle-home/
+
+# ===== 测试覆盖率报告 =====
+/app/build/reports/
+jacoco.exec
+*.ec
+
+# ===== Lint =====
+lint-results*
+
+# ===== 其他 =====
+.cursor/
+.specify/
